@@ -239,4 +239,4 @@ The recommended execution order is:
 
 ## 8) Citation / publication status
 
-The study manuscript metadata and full abstract details can be updated here after publication.
+Chen, X., Wu, Y., Xie, T. et al. Foundation model-powered computer-aided multi-task histopathological diagnosis for female breast cancer in an international multicenter study. *Nature Communications* (2026). [doi:10.1038/s41467-026-79748-3](https://doi.org/10.1038/s41467-026-79748-3)
